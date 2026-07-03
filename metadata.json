@@ -1,0 +1,6 @@
+{
+  "name": "Airtel Partners",
+  "description": "Application de gestion pour les partenaires et managers d'Airtel (KYC client, SIM Swap, rapports, notifications et suivi GPS).",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
